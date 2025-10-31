@@ -1,0 +1,74 @@
+Advanced Data Analytics Lessons
+
+🔹 Lesson 1: Predictive Analytics Basics
+=============================================
+Summary:
+Predictive analytics uses historical data + machine learning to forecast future outcomes.
+Common algorithms: Linear Regression, Decision Trees, Random Forests
+Steps: Data prep → Model training → Evaluation → Deployment
+
+Example:
+E-commerce companies predict which users are likely to buy next week using past behavior.
+
+Video: Predictive Analytics Explained – 15 mins
+
+
+🔹 Lesson 2: Feature Selection Techniques
+===============================================
+Summary:
+Feature selection improves accuracy and reduces overfitting.
+Filter methods (Correlation, Chi-square)
+Wrapper methods (RFE)
+Embedded methods (Lasso Regression, Tree-based importance)
+
+Example:
+From 30 features in customer churn data, only 8 strongly influence churn — these become the final model inputs.
+
+Video: Feature Selection in Machine Learning – 13 mins
+
+
+🔹 Lesson 3: SQL Optimization Techniques
+==============================================
+Summary:
+Optimizing SQL improves query performance.
+Use indexes on search columns
+Avoid SELECT *
+Use EXPLAIN to analyze query plans
+Filter early with WHERE
+
+Example:
+A slow query taking 30s was reduced to 2s by indexing the customer_id column.
+
+Video: SQL Query Optimization Tips – 17 mins
+
+
+🔹 Lesson 4: A/B Testing for Decision Making
+=================================================
+Summary:
+A/B testing helps decide which version of a change performs better.
+Split users into Group A (control) & Group B (test)
+Measure KPI (click rate, conversion rate, etc.)
+Use statistical significance (p-value < 0.05)
+
+Example:
+A streaming platform tested two thumbnails — Thumbnail B increased watch rate by 12%.
+
+Video: A/B Testing Explained with Example – 14 mins
+
+
+🔹 Lesson 5: Case Study – Predicting Customer Churn
+=====================================================
+Summary:
+----------
+Clean & preprocess telecom data
+Select top features using correlation + RFE
+Train Logistic Regression model
+Evaluate using accuracy, recall, F1-score
+Visualize churn probability dashboard
+
+Example:
+A telecom reduced churn by 25% using predictive models and targeted offers for high-risk customers.
+
+Video: Customer Churn Prediction Case Study – 20 mins
+
+
